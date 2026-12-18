@@ -1,0 +1,17 @@
+{
+  "name": "pro-newsletter-audience-monetization",
+  "displayName": "Growing and Monetizing Independent Newsletters Sustainably (Phát triển và kiếm tiền bền vững từ bản tin Newsletter độc lập)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-newsletter-audience-monetization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Growing and Monetizing Independent Newsletters Sustainably | Phát triển và kiếm tiền bền vững từ bản tin Newsletter độc lập - Thiết kế chiến lược bản tin độc lập bền vững gồm định vị",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-newsletter-audience-monetization (Phát triển và kiếm tiền bền vững từ bản tin Newsletter độc lập) to my current task",
+    "Validate inputs and checklist for pro-newsletter-audience-monetization"
+  ]
+}
